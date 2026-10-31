@@ -1,4 +1,3 @@
-
 import tkinter as tk
 from game import Game
 
@@ -26,7 +25,7 @@ title = tk.Label(
     bg=BG,
     fg=WHITE
 )
-title.pack(pady=25)
+title.pack(pady=15)
 
 subtitle = tk.Label(
     root,
@@ -39,7 +38,7 @@ subtitle.pack()
 
 # Game display card
 card = tk.Frame(root, bg=CARD, padx=25, pady=25)
-card.pack(pady=30, padx=30, fill="x")
+card.pack(pady=15, padx=30, fill="x")
 
 # Computer choice
 computer_label = tk.Label(
@@ -72,7 +71,7 @@ result_label.pack(pady=10)
 
 # Choice buttons
 button_frame = tk.Frame(root, bg=BG)
-button_frame.pack(pady=15)
+button_frame.pack(pady=8)
 
 def show_choice(choice):
     # Backend calculates the round
@@ -126,7 +125,7 @@ for symbol, choice in choices:
 
 # Scoreboard
 score_card = tk.Frame(root, bg=CARD, padx=30, pady=18)
-score_card.pack(pady=20)
+score_card.pack(pady=8)
 
 score_title = tk.Label(
     score_card,
@@ -144,7 +143,7 @@ score_label = tk.Label(
     bg=CARD,
     fg=WHITE
 )
-score_label.pack(pady=10)
+score_label.pack(pady=8)
 
 # Reset button
 def reset_game():
@@ -165,7 +164,7 @@ reset_button = tk.Button(
     cursor="hand2",
     command=reset_game
 )
-reset_button.pack(pady=10)
+reset_button.pack(pady=5)
 
 # Footer
 footer = tk.Label(
@@ -175,6 +174,6 @@ footer = tk.Label(
     bg=BG,
     fg="#A1A1AA"
 )
-footer.pack(pady=15)
+footer.pack(pady=5)
 
 root.mainloop()
