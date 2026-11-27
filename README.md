@@ -49,4 +49,5 @@ python -m PyInstaller --onefile --windowed --name RockPaperScissors GUI.py
 The executable is created in `dist/`. Test it on your computer before sharing.
 
 ## Author
-Add your name here.
+Hrishet Pratap Singh
+Divanshika Chandel
